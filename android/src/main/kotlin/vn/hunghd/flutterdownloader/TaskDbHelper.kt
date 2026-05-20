@@ -21,7 +21,7 @@ class TaskDbHelper private constructor(context: Context) :
                 db.execSQL(SQL_DELETE_ENTRIES)
                 onCreate(db)
             }
-        }catch (ex){
+        }catch (e: Exception){
             db.execSQL(SQL_DELETE_ENTRIES)
             onCreate(db)
         }
